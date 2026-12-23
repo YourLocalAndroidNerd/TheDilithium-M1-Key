@@ -3,7 +3,7 @@
 
 SimpleX : https://smp8.simplex.im/g#A2Wdzqa49WKJ8T_7TJblTmDLkQm9k8FgxSzIeTYLqm4
 
-keyoxide : aspe:keyoxide.org:OYHQZBZVTQOVCD3JBX7GNGRSRU
+keyoxide : aspe:keyoxide.org:6HZOJUA4PBABJGU67WZKZH2G4E
 
 fingerprint : C4BA6641FA7A1573A303631E1014232585A3CAC11870DEE789A4786818D33F82
 
